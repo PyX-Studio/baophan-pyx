@@ -1,0 +1,11 @@
+
+pandas 
+numpy
+matplotlib
+pyodbc
+openpyxl
+networkx
+jupyter-book>=1.0,<2
+sphinx-design
+sphinx-copybutton
+-U sphinx
