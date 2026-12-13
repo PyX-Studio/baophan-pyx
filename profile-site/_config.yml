@@ -3,6 +3,7 @@
 
 title: baophan
 author: baophan
+logo: profile_image.png
 
 # Avoid executing example notebooks when building the profile site.
 execute:
