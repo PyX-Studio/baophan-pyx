@@ -1,3 +1,9 @@
+
+---
+title: About me
+---
+
+
 Hi, I'm Bao 👋
 
 I'm passionate about data analysis and data engineering, with experience in risk analysis, compliance, and data-driven decision making. I enjoy designing data pipelines, optimizing data workflows, and transforming raw data into business insights.
