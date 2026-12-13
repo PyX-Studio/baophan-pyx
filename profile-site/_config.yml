@@ -20,7 +20,7 @@ bibtex_bibfiles:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/pyx-studio/baophan-pyx.github.io
+  url: https://github.com/PyX-Studio/baophan-pyx
   path_to_book: profile-site
   branch: main
 
